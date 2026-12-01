@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anka.crunchyapple.si/sitemap.xml
